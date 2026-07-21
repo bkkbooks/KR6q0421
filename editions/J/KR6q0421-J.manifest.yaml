@@ -19,7 +19,7 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0421_000-J.yaml, hash: 'sha256:bb6270b03e9d8e606f9a02fb42f033549558c01f9e405764dabc3ebf74a92478'}
+  - {seq: 0, filename: KR6q0421_000-J.yaml, hash: 'sha256:4372acaeff1fb2d4b95ad1936ff0697310a4cbe0eec50d704a93f1ed8007fb24'}
   - {seq: 1, filename: KR6q0421_001-J.yaml, hash: 'sha256:8d840c3697242638d86d5eac0c30d08ea774e83ae5e1c24acc169254f398d6ae'}
   - {seq: 2, filename: KR6q0421_002-J.yaml, hash: 'sha256:2c20cdc63152c0ea5d80241b02970fc30fda2dc2e194baed6d57957602016410'}
   - {seq: 3, filename: KR6q0421_003-J.yaml, hash: 'sha256:0f914bd61648b880db864a3dc67af6722ac172820cbbb11bc786c2e24adfd994'}
@@ -51,7 +51,7 @@ assets:
   - {seq: 29, filename: KR6q0421_029-J.yaml, hash: 'sha256:6b3037be11b3d86f2be21f75e98f7e4a83f9aadfd656038b164db5db287db972'}
   - {seq: 30, filename: KR6q0421_030-J.yaml, hash: 'sha256:99abc786aa95706cf6ccc846259887f954f50e7bcd65166568f481a69c70dd10'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0421_000-J.markers.yaml, hash: 'sha256:91e9b5524315157cc10c58d6665e9b876d6c7fb63598689828786f237d2e8230'}
+  - {seq: 0, role: markers, filename: assets/KR6q0421_000-J.markers.yaml, hash: 'sha256:d5515c865747a47d0a33b2f664c172e5dd03cefeb9083f59806a4e877e37c9b8'}
   - {seq: 1, role: markers, filename: assets/KR6q0421_001-J.markers.yaml, hash: 'sha256:f60bb1c7ae6935d5517573c3adb39a4352e4d42a1d732de54cb2ed1073864da5'}
   - {seq: 2, role: markers, filename: assets/KR6q0421_002-J.markers.yaml, hash: 'sha256:9969803359aae8769449bca16edb2792d0c68c5388693cf4778451720e17ad3f'}
   - {seq: 3, role: markers, filename: assets/KR6q0421_003-J.markers.yaml, hash: 'sha256:360b925d3d0c54e356ae2cb68c579f12a505ba8d29f873a0db8a9f51174c459e'}
@@ -87,7 +87,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0421_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -97,7 +97,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0421_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 徐昌治序
@@ -107,7 +107,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0421_J_000-mulu-3
     span:
-    - front
+    - body
     - 390
     - 390
   label: 嚴大參序
@@ -117,7 +117,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0421_J_000-mulu-4
     span:
-    - front
+    - body
     - 605
     - 605
   label: 單恂序
@@ -127,7 +127,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0421_J_000-mulu-5
     span:
-    - front
+    - body
     - 831
     - 831
   label: 目錄
@@ -10373,4 +10373,4 @@ table_of_contents:
   label: 募修造
   type: mulu
   level: 1
-hash: sha256:659a52f36b9514330c68025ac39e3e8aa4945077d772765f5e30a3fc9d64fd0e
+hash: sha256:0fc0f78472ee532bad6115b0ded73f948edcb24110eadb1a0666b6298c5c33e5
